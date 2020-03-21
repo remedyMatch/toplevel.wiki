@@ -12,13 +12,13 @@ Tim: PO / Multiprojektmanagment
 * Marco
 * Sabina
 
-Für später die Übersetzung von use cases in technische Requirements
+# Für später die Übersetzung von use cases in technische Requirements
 * Marco
 * Roman
 * Carsten
 * Andreas
 
-Vision formulieren
+# Vision formulieren
 * Carsten
 * Markus
 * Sabina
