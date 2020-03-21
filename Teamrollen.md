@@ -1,8 +1,9 @@
 Teamrollen:
 Tim: PO / Multiprojektmanagment
 
-* Overall Team Lead
-** Name:
-** Funktion:
-
-* 
+Melanie: UseCases / Requirements
+Carsten:
+Marco:
+Thorben:
+Markus:
+Andreas: UseCases / Requirements
